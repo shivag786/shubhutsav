@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shubh Utsav | Wedding & Event Planners in India </title>
+<meta name="description" content="Shubh Utsav – India's premium wedding & event planners. Destination weddings, decor, Haldi, Mehndi, Sangeet, catering, corporate events & more. Call +91 79997 86319.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root{
+  --maroon:#7a0f2b; --maroon-d:#4a0819; --gold:#d4a24c; --gold-l:#f3d58c;
+  --cream:#fff8ef; --ink:#2b1a1f; --muted:#7b6a6f; --white:#fff;
+  --shadow:0 20px 50px -20px rgba(74,8,25,.35);
+  --r:18px;
+  --font:"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:var(--font);color:var(--ink);background:var(--cream);overflow-x:hidden;line-height:1.65}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.container{width:min(1200px,92%);margin:auto}
+section{padding:100px 0;position:relative}
+.script{display:inline-block;font-family:var(--font);color:var(--gold);font-size:.85rem;font-weight:600;letter-spacing:3px;text-transform:uppercase;line-height:1.5;margin-bottom:4px}
+h1,h2,h3,h4{font-family:var(--font);line-height:1.3;font-weight:700;letter-spacing:-.2px}
+p{line-height:1.7}
+.sec-head{text-align:center;max-width:720px;margin:0 auto 60px}
+.sec-head h2{font-size:clamp(1.7rem,3.6vw,2.6rem);color:var(--maroon);margin:8px 0 16px}
+.sec-head p{color:var(--muted)}
+.divider{display:flex;align-items:center;justify-content:center;gap:12px;color:var(--gold);margin:10px 0}
+.divider::before,.divider::after{content:"";width:60px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 30px;border-radius:50px;font-weight:500;letter-spacing:.3px;transition:.35s;cursor:pointer;border:none;font-family:inherit;font-size:1rem}
+.btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold-l),var(--gold));background-size:200%;color:var(--maroon-d);box-shadow:0 10px 30px -10px rgba(212,162,76,.8)}
+.btn-gold:hover{background-position:100%;transform:translateY(-3px)}
+.btn-outline{border:1.5px solid rgba(255,255,255,.8);color:#fff}
+.btn-outline:hover{background:#fff;color:var(--maroon)}
+.btn-maroon{background:var(--maroon);color:#fff}
+.btn-maroon:hover{background:var(--maroon-d);transform:translateY(-3px)}
+.img-bg{background:linear-gradient(135deg,#7a0f2b,#d4a24c)}
+
+/* Preloader */
+#preloader{position:fixed;inset:0;background:var(--maroon-d);z-index:9999;display:grid;place-items:center;transition:opacity .6s,visibility .6s}
+#preloader.hide{opacity:0;visibility:hidden}
+.loader-ring{width:90px;height:90px;border-radius:50%;border:3px solid rgba(212,162,76,.2);border-top-color:var(--gold);animation:spin 1s linear infinite;position:relative}
+.loader-text{position:absolute;color:var(--gold);font-family:var(--font);font-size:1.2rem;font-weight:700}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* Top bar */
+.topbar{background:var(--maroon-d);color:#f5e6d0;font-size:.82rem;padding:8px 0}
+.topbar .container{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.topbar a{margin-left:16px;opacity:.9}.topbar a:hover{color:var(--gold)}
+.topbar i{color:var(--gold);margin-right:6px}
+
+/* Navbar */
+header{position:fixed;top:0;left:0;right:0;z-index:1000;transition:.4s}
+header.scrolled{background:rgba(74,8,25,.92);backdrop-filter:blur(14px);box-shadow:0 10px 30px rgba(0,0,0,.2)}
+header.scrolled .topbar{display:none}
+nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0;transition:.4s}
+header.scrolled nav{padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;color:#fff}
+.logo-mark{width:46px;height:46px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;font-family:var(--font);color:var(--gold);font-size:1rem;font-weight:700;flex-shrink:0}
+.logo b{font-family:var(--font);font-size:1.3rem;display:block;line-height:1.2}
+.logo small{font-size:.62rem;letter-spacing:2.5px;display:block;line-height:1.4;color:var(--gold-l);text-transform:uppercase}
+.nav-links{display:flex;gap:6px;list-style:none;align-items:center}
+.nav-links a{color:#fff;padding:8px 14px;font-size:.93rem;position:relative;border-radius:30px;transition:.3s}
+.nav-links a::after{content:"";position:absolute;left:50%;bottom:2px;width:0;height:2px;background:var(--gold);transition:.3s;transform:translateX(-50%)}
+.nav-links a:hover::after,.nav-links a.active::after{width:50%}
+.nav-links a:hover,.nav-links a.active{color:var(--gold-l)}
+.nav-cta{margin-left:10px;padding:10px 22px !important;background:var(--gold);color:var(--maroon-d) !important;font-weight:600}
+.nav-cta::after{display:none}
+.hamburger{display:none;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);cursor:pointer;position:relative;z-index:1101}
+.hamburger span{position:absolute;left:12px;width:20px;height:2px;background:#fff;transition:.35s}
+.hamburger span:nth-child(1){top:15px}.hamburger span:nth-child(2){top:21px}.hamburger span:nth-child(3){top:27px}
+.hamburger.open span:nth-child(1){top:21px;transform:rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){top:21px;transform:rotate(-45deg)}
+.mobile-menu{position:fixed;inset:0;background:linear-gradient(160deg,var(--maroon-d),var(--maroon));z-index:1100;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;clip-path:circle(0 at calc(100% - 40px) 40px);transition:clip-path .7s cubic-bezier(.77,0,.18,1)}
+.mobile-menu.open{clip-path:circle(150% at calc(100% - 40px) 40px)}
+.mm-close{position:absolute;top:20px;right:20px;width:48px;height:48px;border-radius:50%;border:1px solid var(--gold);background:rgba(255,255,255,.08);color:#fff;font-size:1.3rem;line-height:1;cursor:pointer;display:grid;place-items:center;transition:.3s;font-family:Arial,sans-serif;z-index:5}
+.mm-close:hover{background:var(--gold);color:var(--maroon-d);transform:rotate(90deg)}
+.mobile-menu{overflow-y:auto;padding:80px 20px 40px}
+.mobile-menu a{color:#fff;font-family:var(--font);font-size:1.35rem;font-weight:600;padding:8px;line-height:1.4;opacity:0;transform:translateY(20px);transition:.4s}
+.mobile-menu.open a{opacity:1;transform:none}
+.mobile-menu a:hover{color:var(--gold)}
+.mobile-menu .mm-contact{margin-top:24px;display:flex;gap:14px}
+.mobile-menu .mm-contact a{font-size:1.2rem;width:50px;height:50px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold)}
+
+/* Hero */
+.hero{min-height:100vh;position:relative;overflow:hidden;padding:150px 0 120px;display:flex;align-items:center;color:#fff}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity 1.6s ease}
+.slide.active{opacity:1}
+.slide img{width:100%;height:100%;object-fit:cover;transform:scale(1.15)}
+.slide.active img{animation:kenburns 8s ease-out forwards}
+@keyframes kenburns{from{transform:scale(1.15)}to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(40,4,14,.88) 0%,rgba(74,8,25,.55) 55%,rgba(0,0,0,.25) 100%);z-index:1}
+.hero-content{position:relative;z-index:3;max-width:720px}
+.hero-content .script{font-size:.9rem;color:var(--gold-l)}
+.hero h1{font-size:clamp(2rem,5.2vw,3.8rem);margin:10px 0 22px;font-weight:800;line-height:1.25}
+.hero h1 .typed{color:var(--gold-l);border-right:3px solid var(--gold);padding-right:6px;display:inline-block;min-height:1.25em}
+.hero p{font-size:1.08rem;opacity:.92;max-width:560px;margin-bottom:34px}
+.hero-btns{display:flex;gap:16px;flex-wrap:wrap}
+.hero-badges{display:flex;gap:28px;margin-top:44px;flex-wrap:wrap}
+.hero-badges div{display:flex;align-items:center;gap:10px;font-size:.9rem;line-height:1.4}
+.hero-badges i{color:var(--gold);font-size:1.3rem}
+.slide-dots{position:absolute;bottom:30px;left:50%;transform:translateX(-50%);z-index:4;display:flex;gap:10px}
+.slide-dots button{width:12px;height:12px;border-radius:20px;border:1px solid var(--gold);background:transparent;cursor:pointer;transition:.4s}
+.slide-dots button.active{width:36px;background:var(--gold)}
+.scroll-down{position:absolute;bottom:34px;right:4%;z-index:4;color:#fff;font-size:.75rem;letter-spacing:3px;writing-mode:vertical-rl;display:flex;align-items:center;gap:10px}
+.scroll-down::after{content:"";width:1px;height:60px;background:linear-gradient(var(--gold),transparent);animation:drop 2s infinite}
+@keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+#petals{position:absolute;inset:0;z-index:2;pointer-events:none}
+.petal{position:absolute;top:-30px;width:14px;height:18px;background:radial-gradient(circle at 30% 30%,#ffb3a7,#e0475e);border-radius:150% 0 150% 0;opacity:.85;animation:fall linear forwards}
+.petal.g{background:radial-gradient(circle at 30% 30%,#ffe9a8,#e7a72b)}
+@keyframes fall{to{transform:translate(var(--x),110vh) rotate(720deg)}}
+
+/* Stats */
+.stats{padding:0;margin-top:-70px;z-index:5}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden;position:relative}
+.stat{padding:34px 20px;text-align:center;border-right:1px solid #f1e4d4;position:relative}
+.stat:last-child{border:none}
+.stat i{font-size:1.8rem;color:var(--gold);margin-bottom:8px}
+.stat h3{font-size:2.4rem;color:var(--maroon)}
+.stat p{color:var(--muted);font-size:.9rem}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.about-imgs{position:relative;height:560px}
+.about-imgs .a1{position:absolute;left:0;top:0;width:72%;height:80%;border-radius:200px 200px var(--r) var(--r);overflow:hidden;box-shadow:var(--shadow)}
+.about-imgs .a2{position:absolute;right:0;bottom:0;width:52%;height:55%;border-radius:var(--r);overflow:hidden;border:8px solid var(--cream);box-shadow:var(--shadow)}
+.about-imgs img{width:100%;height:100%;object-fit:cover;transition:1s}
+.about-imgs div:hover img{transform:scale(1.08)}
+.exp-badge{position:absolute;left:-10px;bottom:40px;background:var(--maroon);color:#fff;padding:22px 26px;border-radius:var(--r);text-align:center;line-height:1.4;font-size:.9rem;animation:float 4s ease-in-out infinite;z-index:2}
+.exp-badge b{font-family:var(--font);font-size:2.2rem;color:var(--gold);display:block;line-height:1.2;margin-bottom:4px}
+@keyframes float{50%{transform:translateY(-12px)}}
+.about-text h2{font-size:clamp(1.7rem,3.6vw,2.5rem);color:var(--maroon);margin:8px 0 20px}
+.about-text p{color:var(--muted);margin-bottom:16px}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0 32px}
+.checks div{display:flex;gap:10px;align-items:center;font-weight:500;font-size:.95rem}
+.checks i{color:#fff;background:var(--gold);width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:.7rem;flex-shrink:0}
+
+/* Services */
+.services{background:#fff}
+.services::before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23d4a24c' stroke-opacity='.12'%3E%3Ccircle cx='40' cy='40' r='18'/%3E%3Cpath d='M40 10v60M10 40h60'/%3E%3C/g%3E%3C/svg%3E");pointer-events:none}
+.svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;position:relative}
+.svc{position:relative;height:380px;border-radius:var(--r);overflow:hidden;cursor:pointer;box-shadow:var(--shadow)}
+.svc img{width:100%;height:100%;object-fit:cover;transition:1s}
+.svc::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(40,4,14,.95) 10%,rgba(40,4,14,.2) 60%,transparent);transition:.5s}
+.svc-body{position:absolute;left:0;right:0;bottom:0;padding:24px;color:#fff;z-index:2;transform:translateY(70px);transition:.5s}
+.svc-body .ic{width:50px;height:50px;border-radius:50%;background:var(--gold);color:var(--maroon-d);display:grid;place-items:center;font-size:1.2rem;margin-bottom:12px}
+.svc-body h3{font-size:1.2rem;margin-bottom:10px;line-height:1.35}
+.svc-body p{font-size:.86rem;opacity:0;transition:.5s;color:#f2dfd0;line-height:1.6;min-height:3.2em}
+.svc:hover img{transform:scale(1.12)}
+.svc:hover .svc-body{transform:none}
+.svc:hover .svc-body p{opacity:1}
+.svc:hover::after{background:linear-gradient(to top,rgba(122,15,43,.97) 25%,rgba(122,15,43,.4) 80%,transparent)}
+
+/* Rituals timeline */
+.rituals{background:linear-gradient(160deg,var(--maroon-d),var(--maroon));color:#fff;overflow:hidden}
+.rituals .sec-head h2{color:#fff}.rituals .sec-head p{color:#f0d9c7}
+.ritual-track{display:flex;gap:22px;overflow-x:auto;padding:10px 4px 30px;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:var(--gold) transparent}
+.ritual{flex:0 0 250px;scroll-snap-align:start;background:rgba(255,255,255,.06);border:1px solid rgba(212,162,76,.35);border-radius:var(--r);padding:30px 24px;text-align:center;transition:.4s;backdrop-filter:blur(6px)}
+.ritual:hover{background:rgba(212,162,76,.15);transform:translateY(-8px)}
+.ritual .num{font-family:var(--font);font-size:1.5rem;font-weight:700;color:var(--gold);line-height:1.3}
+.ritual i{font-size:2rem;color:var(--gold-l);margin:12px 0 16px;display:block}
+.ritual h4{font-size:1.2rem;margin-bottom:10px}
+.ritual p{font-size:.86rem;color:#eed8c8}
+
+/* Why */
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.why{background:#fff;padding:36px 30px;border-radius:var(--r);box-shadow:0 10px 30px -15px rgba(74,8,25,.2);position:relative;overflow:hidden;transition:.4s}
+.why::before{content:"";position:absolute;left:0;top:0;width:100%;height:4px;background:linear-gradient(90deg,var(--maroon),var(--gold));transform:scaleX(0);transform-origin:left;transition:.5s}
+.why:hover{transform:translateY(-10px);box-shadow:var(--shadow)}
+.why:hover::before{transform:scaleX(1)}
+.why i{font-size:1.6rem;width:64px;height:64px;border-radius:16px;display:grid;place-items:center;background:#fbeee0;color:var(--maroon);margin-bottom:18px;transition:.4s}
+.why:hover i{background:var(--maroon);color:var(--gold);transform:rotate(-8deg)}
+.why h4{font-size:1.25rem;margin-bottom:8px;color:var(--maroon)}
+.why p{color:var(--muted);font-size:.92rem}
+
+/* Destinations */
+.dest{background:#fff}
+.dest-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:240px;gap:18px}
+.d-card{position:relative;border-radius:var(--r);overflow:hidden;cursor:pointer}
+.d-card.big{grid-column:span 2;grid-row:span 2}
+.d-card.wide{grid-column:span 2}
+.d-card img{width:100%;height:100%;object-fit:cover;transition:1.2s}
+.d-card::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.75),transparent 60%)}
+.d-card span{position:absolute;bottom:18px;left:20px;right:20px;z-index:2;color:#fff}
+.d-card span b{font-family:var(--font);font-size:1.25rem;display:block;line-height:1.3;margin-bottom:4px}
+.d-card span small{color:var(--gold-l);font-size:.8rem;letter-spacing:1px}
+.d-card:hover img{transform:scale(1.1) rotate(1deg)}
+
+/* Packages */
+.pkg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;align-items:stretch}
+.pkg{background:#fff;border-radius:24px;padding:42px 34px;text-align:center;box-shadow:0 15px 40px -20px rgba(74,8,25,.3);transition:.4s;position:relative;display:flex;flex-direction:column}
+.pkg:hover{transform:translateY(-10px)}
+.pkg.pop{background:linear-gradient(160deg,var(--maroon),var(--maroon-d));color:#fff;transform:scale(1.05)}
+.pkg.pop:hover{transform:scale(1.05) translateY(-10px)}
+.pkg .tag{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--gold);color:var(--maroon-d);font-size:.75rem;font-weight:600;padding:6px 18px;border-radius:30px;letter-spacing:1px}
+.pkg h3{font-size:1.5rem;margin-bottom:8px}
+.pkg .price{font-family:var(--font);font-size:2.3rem;font-weight:700;color:var(--maroon);margin:16px 0 6px;line-height:1.2}
+.pkg.pop .price{color:var(--gold)}
+.pkg .price small{font-size:.85rem;font-weight:400;margin-left:4px}
+.pkg .sub{font-size:.85rem;color:var(--muted)}
+.pkg.pop .sub{color:#e8cfc0}
+.pkg ul{list-style:none;text-align:left;margin:26px 0 30px;flex:1}
+.pkg li{padding:9px 0;border-bottom:1px dashed #eadbc9;font-size:.92rem;display:flex;gap:10px}
+.pkg.pop li{border-color:rgba(255,255,255,.18)}
+.pkg li i{color:var(--gold);margin-top:5px}
+
+/* Process */
+.process{background:#fff}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;position:relative}
+.steps::before{content:"";position:absolute;top:45px;left:12%;right:12%;height:2px;background:repeating-linear-gradient(90deg,var(--gold) 0 10px,transparent 10px 18px)}
+.step{text-align:center;position:relative}
+.step .circle{width:90px;height:90px;border-radius:50%;margin:0 auto 20px;background:var(--cream);border:2px solid var(--gold);display:grid;place-items:center;font-size:1.8rem;color:var(--maroon);position:relative;transition:.4s}
+.step:hover .circle{background:var(--maroon);color:var(--gold);transform:rotateY(360deg)}
+.step .circle b{position:absolute;top:-6px;right:-6px;width:30px;height:30px;border-radius:50%;background:var(--maroon);color:#fff;font-size:.8rem;display:grid;place-items:center;font-family:var(--font)}
+.step h4{color:var(--maroon);font-size:1.2rem;margin-bottom:6px}
+.step p{color:var(--muted);font-size:.9rem}
+
+/* Gallery */
+.filters{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:36px}
+.filters button{padding:9px 22px;border-radius:30px;border:1px solid var(--gold);background:transparent;color:var(--maroon);cursor:pointer;font-family:inherit;transition:.3s}
+.filters button.active,.filters button:hover{background:var(--maroon);color:#fff;border-color:var(--maroon)}
+.gallery{columns:4 240px;column-gap:16px}
+.g-item{break-inside:avoid;margin-bottom:16px;border-radius:14px;overflow:hidden;position:relative;cursor:zoom-in;transition:opacity .4s,transform .4s}
+.g-item.hide{display:none}
+.g-item img{width:100%;transition:.8s}
+.g-item::after{content:"\f00e";font-family:"Font Awesome 6 Free";font-weight:900;position:absolute;inset:0;background:rgba(122,15,43,.55);color:#fff;display:grid;place-items:center;font-size:1.6rem;opacity:0;transition:.4s}
+.g-item:hover::after{opacity:1}
+.g-item:hover img{transform:scale(1.08)}
+.lightbox{position:fixed;inset:0;background:rgba(20,2,8,.94);z-index:3000;display:none;align-items:center;justify-content:center;padding:20px}
+.lightbox.open{display:flex;animation:fade .4s}
+.lightbox img{max-height:86vh;max-width:92vw;border-radius:12px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.lb-btn{position:absolute;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.3);width:50px;height:50px;border-radius:50%;cursor:pointer;font-size:1.2rem}
+.lb-close{top:20px;right:20px}.lb-prev{left:20px}.lb-next{right:20px}
+@keyframes fade{from{opacity:0}}
+
+/* Video CTA */
+.cta-band{background:linear-gradient(rgba(74,8,25,.82),rgba(74,8,25,.82)),url("https://images.unsplash.com/photo-1560117531-02eeab8e3593?auto=format&fit=crop&w=1600&q=75") center/cover fixed;color:#fff;text-align:center;padding:120px 0}
+.cta-band h2{font-size:clamp(2rem,5vw,3.4rem);margin:10px 0 18px}
+.cta-band p{max-width:620px;margin:0 auto 34px;opacity:.9}
+
+/* Testimonials */
+.testi-wrap{position:relative;max-width:860px;margin:auto;overflow:hidden}
+.testi-track{display:flex;transition:transform .7s cubic-bezier(.65,0,.35,1)}
+.testi{flex:0 0 100%;padding:10px 20px;text-align:center}
+.testi .q{font-size:3rem;color:var(--gold);line-height:1;height:30px;font-family:Georgia,serif}
+.testi p{font-family:var(--font);font-size:clamp(1rem,2vw,1.25rem);color:var(--ink);margin:18px 0 28px;line-height:1.75}
+.testi .who{display:flex;align-items:center;justify-content:center;gap:14px}
+.testi .av{width:58px;height:58px;border-radius:50%;background:linear-gradient(135deg,var(--maroon),var(--gold));color:#fff;display:grid;place-items:center;font-weight:600;font-size:1.1rem}
+.testi .who{text-align:left}.testi .who b{display:block;color:var(--maroon);line-height:1.4}.testi .who small{display:block;line-height:1.5}
+.testi .who small{color:var(--muted)}
+.stars{color:var(--gold);margin-top:4px;font-size:.8rem}
+.testi-nav{display:flex;justify-content:center;gap:12px;margin-top:30px}
+.testi-nav button{width:46px;height:46px;border-radius:50%;border:1px solid var(--gold);background:#fff;color:var(--maroon);cursor:pointer;transition:.3s}
+.testi-nav button:hover{background:var(--maroon);color:#fff}
+
+/* FAQ */
+.faq{background:#fff}
+.faq-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:60px;align-items:start}
+.faq-img{border-radius:200px 200px var(--r) var(--r);overflow:hidden;height:520px;box-shadow:var(--shadow)}
+.faq-img img{width:100%;height:100%;object-fit:cover}
+.acc{border-bottom:1px solid #eedfcd}
+.acc-h{width:100%;background:none;border:none;text-align:left;padding:20px 0;font-family:var(--font);font-size:1.05rem;font-weight:600;line-height:1.5;align-items:center;color:var(--maroon);display:flex;justify-content:space-between;gap:14px;cursor:pointer}
+.acc-h i{transition:.4s;color:var(--gold)}
+.acc.open .acc-h i{transform:rotate(45deg)}
+.acc-b{max-height:0;overflow:hidden;transition:max-height .5s ease;color:var(--muted);font-size:.95rem}
+.acc-b p{padding-bottom:20px}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1.3fr;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.contact-info{background:linear-gradient(160deg,var(--maroon),var(--maroon-d));color:#fff;padding:50px 40px;position:relative;overflow:hidden}
+.contact-info::after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;border:40px solid rgba(212,162,76,.12);right:-90px;bottom:-90px}
+.contact-info h3{font-size:1.7rem;margin:8px 0 16px}
+.contact-info>p{opacity:.85;margin-bottom:30px}
+.ci{display:flex;gap:16px;margin-bottom:22px;align-items:flex-start}
+.ci i{width:46px;height:46px;border-radius:50%;background:rgba(212,162,76,.18);color:var(--gold);display:grid;place-items:center;flex-shrink:0}
+.ci{line-height:1.5}.ci small{color:var(--gold-l);display:block;margin-bottom:2px;font-size:.78rem;letter-spacing:1px;text-transform:uppercase}
+.socials{display:flex;gap:10px;margin-top:30px;position:relative;z-index:2}
+.socials a{width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.3);display:grid;place-items:center;transition:.3s}
+.socials a:hover{background:var(--gold);color:var(--maroon-d);border-color:var(--gold);transform:translateY(-4px)}
+form{padding:50px 40px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+form h3{grid-column:1/-1;font-size:1.6rem;color:var(--maroon)}
+.field{display:flex;flex-direction:column;gap:6px}
+.field.full{grid-column:1/-1}
+.field label{font-size:.82rem;font-weight:500;color:var(--muted)}
+.field input,.field select,.field textarea{padding:13px 16px;border:1px solid #ead9c6;border-radius:12px;font-family:inherit;font-size:.95rem;background:var(--cream);transition:.3s;outline:none;width:100%}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold);box-shadow:0 0 0 4px rgba(212,162,76,.15);background:#fff}
+form .btn{grid-column:1/-1;justify-content:center}
+
+/* Footer */
+footer{background:#1d0409;color:#cdb8ad;padding:80px 0 0}
+.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:40px}
+footer h4{color:#fff;font-size:1.2rem;margin-bottom:20px;position:relative;padding-bottom:10px}
+footer h4::after{content:"";position:absolute;left:0;bottom:0;width:40px;height:2px;background:var(--gold)}
+footer ul{list-style:none}
+footer li{margin-bottom:10px;font-size:.92rem}
+footer li a:hover{color:var(--gold);padding-left:6px}
+footer li a{transition:.3s}
+.f-bottom{border-top:1px solid rgba(255,255,255,.08);margin-top:60px;padding:22px 0;text-align:center;font-size:.85rem}
+
+/* Floating buttons */
+.float-btns{position:fixed;right:20px;bottom:24px;z-index:1500;display:flex;flex-direction:column;gap:14px}
+.fb{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:1.6rem;box-shadow:0 10px 25px rgba(0,0,0,.3);position:relative;transition:.3s}
+.fb:hover{transform:scale(1.1)}
+.fb.wa{background:#25D366}
+.fb.call{background:var(--maroon);font-size:1.3rem}
+.fb::before{content:"";position:absolute;inset:0;border-radius:50%;background:inherit;z-index:-1;animation:pulse 2s infinite}
+.fb.call i{animation:ring 1.6s infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.8);opacity:0}}
+@keyframes ring{0%,100%{transform:rotate(0)}10%,30%{transform:rotate(-18deg)}20%,40%{transform:rotate(18deg)}50%{transform:rotate(0)}}
+.fb .tip{position:absolute;right:72px;background:#fff;color:var(--ink);font-size:.8rem;padding:6px 14px;border-radius:20px;white-space:nowrap;box-shadow:0 6px 18px rgba(0,0,0,.15);opacity:0;transform:translateX(10px);transition:.3s;pointer-events:none}
+.fb:hover .tip{opacity:1;transform:none}
+.to-top{position:fixed;left:20px;bottom:24px;width:46px;height:46px;border-radius:50%;background:var(--gold);color:var(--maroon-d);border:none;cursor:pointer;z-index:1500;opacity:0;visibility:hidden;transition:.4s;box-shadow:0 8px 20px rgba(0,0,0,.2)}
+.to-top.show{opacity:1;visibility:visible}
+
+/* Reveal animations */
+.reveal{opacity:0;transform:translateY(50px);transition:opacity 1s ease,transform 1s ease}
+.reveal.left{transform:translateX(-60px)}
+.reveal.right{transform:translateX(60px)}
+.reveal.zoom{transform:scale(.85)}
+.reveal.in{opacity:1;transform:none}
+
+/* Responsive */
+@media (max-width:1100px){
+  .svc-grid{grid-template-columns:repeat(3,1fr)}
+  .nav-links a{padding:8px 10px;font-size:.88rem}
+}
+@media (max-width:960px){
+  .nav-links{display:none}
+  .hamburger{display:block}
+  .about-grid,.faq-grid{grid-template-columns:1fr;gap:50px}
+  .about-imgs{height:460px}
+  .svc-grid{grid-template-columns:repeat(2,1fr)}
+  .why-grid{grid-template-columns:repeat(2,1fr)}
+  .dest-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:200px}
+  .pkg-grid{grid-template-columns:1fr;max-width:460px;margin:auto}
+  .pkg.pop{transform:none}.pkg.pop:hover{transform:translateY(-10px)}
+  .steps{grid-template-columns:repeat(2,1fr);row-gap:50px}
+  .steps::before{display:none}
+  .contact-grid{grid-template-columns:1fr}
+  .f-grid{grid-template-columns:1fr 1fr}
+  .faq-img{height:360px}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .stat:nth-child(2){border-right:none}
+  .stat:nth-child(-n+2){border-bottom:1px solid #f1e4d4}
+  .cta-band{background-attachment:scroll}
+}
+@media (max-width:600px){
+  section{padding:70px 0}
+  .topbar .tb-left{display:none}
+  .topbar .container{justify-content:center}
+  .hero{padding:130px 0 90px}
+  .hero p{font-size:1rem}
+  .hero-btns .btn{width:100%;justify-content:center}
+  .hero-badges{flex-direction:column;gap:10px;margin-top:30px}
+  .sec-head{margin-bottom:40px}
+  .svc-body h3{font-size:1.1rem}
+  .scroll-down{display:none}
+  .svc-grid,.why-grid{grid-template-columns:1fr}
+  .svc{height:330px}
+  .svc-body{transform:none}.svc-body p{opacity:1}
+  .dest-grid{grid-template-columns:1fr 1fr;grid-auto-rows:160px}
+  .d-card.big{grid-column:span 2;grid-row:span 2}
+  .steps{grid-template-columns:1fr}
+  .checks{grid-template-columns:1fr}
+  .about-imgs{height:380px}
+  .exp-badge{padding:14px 18px;bottom:20px}
+  .exp-badge b{font-size:2rem}
+  form{grid-template-columns:1fr;padding:34px 22px}
+  .contact-info{padding:40px 24px}
+  .f-grid{grid-template-columns:1fr}
+  .stat{padding:24px 10px}.stat h3{font-size:1.8rem}
+  .fb{width:52px;height:52px}
+  .logo b{font-size:1.2rem}
+  .lb-prev,.lb-next{bottom:20px;top:auto}
+}
+</style>
+</head>
+<body>
+
+<div id="preloader"><div class="loader-ring"></div><span class="loader-text">SU</span></div>
+
+<!-- Header -->
+<header id="header">
+  <div class="topbar">
+    <div class="container">
+      <div class="tb-left"><i class="fa-solid fa-location-dot"></i>Weddings & Events Across India</div>
+      <div><a href="tel:+916393737192"><i class="fa-solid fa-phone"></i>+91 63937 37192</a><a href="mailto:hello@shubhutsav.in"><i class="fa-solid fa-envelope"></i>hello@shubhutsav.in</a></div>
+    </div>
+  </div>
+  <div class="container">
+    <nav>
+      <a href="#home" class="logo"><div class="logo-mark">SU</div><div><b>Shubh Utsav</b><small>Weddings & Events</small></div></a>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact" class="nav-cta">Book Consultation</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </nav>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mm-close" id="mmClose" aria-label="Close menu">&#10005;</button>
+  <a href="#home">Home</a><a href="#about">About Us</a><a href="#services">Services</a><a href="#destinations">Destinations</a><a href="#packages">Packages</a><a href="#gallery">Gallery</a><a href="#testimonials">Reviews</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+  <div class="mm-contact">
+    <a href="tel:+916393737192" aria-label="Call"><i class="fa-solid fa-phone"></i></a>
+    <a href="https://wa.me/916393737192" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+  </div>
+</div>
+
+<!-- Hero -->
+<section class="hero" id="home">
+  <div class="slide active"><img src="https://images.unsplash.com/photo-1587271407850-8d438ca9fdf2?auto=format&fit=crop&w=1920&q=75" alt="Royal Indian wedding mandap at a fort"></div>
+  <div class="slide"><img src="https://images.unsplash.com/photo-1587271636175-90d58cdad458?auto=format&fit=crop&w=1920&q=75" alt="Indian wedding stage decor"></div>
+  <div class="slide"><img src="https://images.unsplash.com/photo-1772127822525-7eda37383b9f?auto=format&fit=crop&w=1920&q=75" alt="Illuminated floral arch at night"></div>
+  <div class="slide"><img src="https://images.unsplash.com/photo-1630526720753-aa4e71acf67d?auto=format&fit=crop&w=1920&q=75" alt="Indian couple in traditional attire"></div>
+  <div id="petals"></div>
+  <div class="container hero-content">
+    <div class="script reveal">Shubh Vivah • Shubh Aarambh</div>
+    <h1 class="reveal">We Craft<br><span class="typed" id="typed">Royal Weddings</span></h1>
+    <p class="reveal">From the first Roka to the final Vidaai – India's trusted wedding & event planners creating unforgettable celebrations full of colour, tradition and luxury.</p>
+    <div class="hero-btns reveal">
+      <a href="#contact" class="btn btn-gold"><i class="fa-regular fa-calendar-check"></i> Plan My Event</a>
+      <a href="https://wa.me/916393737192?text=Hi%2C%20I%20want%20to%20plan%20a%20wedding%2Fevent" target="_blank" class="btn btn-outline"><i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</a>
+    </div>
+    <div class="hero-badges reveal">
+      <div><i class="fa-solid fa-award"></i>10+ Years Experience</div>
+      <div><i class="fa-solid fa-heart"></i>1200+ Happy Couples</div>
+      <div><i class="fa-solid fa-map-location-dot"></i>50+ Cities</div>
+    </div>
+  </div>
+  <div class="slide-dots" id="dots"></div>
+  <div class="scroll-down">SCROLL</div>
+</section>
+
+<!-- Stats -->
+<section class="stats">
+  <div class="container">
+    <div class="stats-grid reveal">
+      <div class="stat"><i class="fa-solid fa-ring"></i><h3><span class="count" data-to="1200">0</span>+</h3><p>Weddings Planned</p></div>
+      <div class="stat"><i class="fa-solid fa-champagne-glasses"></i><h3><span class="count" data-to="850">0</span>+</h3><p>Events & Parties</p></div>
+      <div class="stat"><i class="fa-solid fa-city"></i><h3><span class="count" data-to="50">0</span>+</h3><p>Cities Covered</p></div>
+      <div class="stat"><i class="fa-solid fa-star"></i><h3><span class="count" data-to="98">0</span>%</h3><p>Client Satisfaction</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about">
+  <div class="container about-grid">
+    <div class="about-imgs reveal left">
+      <div class="a1 img-bg"><img src="https://images.unsplash.com/photo-1722952934708-749c22eb2e58?auto=format&fit=crop&w=900&q=75" alt="Couple at their wedding ceremony" loading="lazy"></div>
+      <div class="a2 img-bg"><img src="https://images.unsplash.com/photo-1621801306185-8c0ccf9c8eb8?auto=format&fit=crop&w=700&q=75" alt="Bride's hand with henna and jewellery" loading="lazy"></div>
+      <div class="exp-badge"><b>10+</b>Years of<br>Celebrations</div>
+    </div>
+    <div class="about-text reveal right">
+      <span class="script">About Us</span>
+      <h2>Turning Your Dreams into Timeless Celebrations</h2>
+      <p>Shubh Utsav is a full-service wedding & event planning company that blends Indian traditions with modern luxury. Whether it's an intimate Haldi at home or a 1,000-guest royal wedding in Udaipur, our team handles every detail so you can simply enjoy the moment.</p>
+      <p>From venue scouting, décor and catering to artist management, guest hospitality and photography – one team, one call, zero stress.</p>
+      <div class="checks">
+        <div><i class="fa-solid fa-check"></i>Personal Wedding Manager</div>
+        <div><i class="fa-solid fa-check"></i>Budget-Friendly Packages</div>
+        <div><i class="fa-solid fa-check"></i>500+ Verified Vendors</div>
+        <div><i class="fa-solid fa-check"></i>Destination Specialists</div>
+        <div><i class="fa-solid fa-check"></i>Custom Theme Décor</div>
+        <div><i class="fa-solid fa-check"></i>24×7 On-Ground Team</div>
+      </div>
+      <a href="#services" class="btn btn-maroon">Explore Services <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="script">What We Do</span>
+      <h2>Our Premium Services</h2>
+      <div class="divider"><i class="fa-solid fa-diamond"></i></div>
+      <p>Everything you need for a perfect celebration – planned, designed and executed by experts.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc reveal img-bg"><img src="https://images.unsplash.com/photo-1738225734899-30852be7e396?auto=format&fit=crop&w=700&q=75" alt="Wedding planning" loading="lazy"><div class="svc-body"><div class="ic"><i class="fa-solid fa-ring"></i></div><h3>Wedding Planning</h3><p>End-to-end planning from Roka to Vidaai with a dedicated wedding manager.</p></div></div>
+      <div class="svc reveal img-bg"><img src="https://images.unsplash.com/photo-1772127822562-a898d9f5733c?auto=format&fit=crop&w=700&q=75" alt="Destination wedding" loading="lazy"><div class="svc-body"><div class="ic"><i class="fa-solid fa-plane-departure"></i></div><h3>Destination Weddings</h3><p>Palaces, beaches & hills – Udaipur, Jaipur, Goa, Kerala and beyond.</p></div></div>
+      <div class="svc reveal img-bg"><img src="https://images.unsplash.com/photo-1757589227072-0dd17af42433?auto=format&fit=crop&w=700&q=75" alt="Decor" loading="lazy"><div class="svc-body"><div class="ic"><i class="fa-solid fa-spa"></i></div><h3>Décor & Theme Design</h3><p>Mandap, stage, floral, lighting & entrance décor crafted around your theme.</p></div></div>
+      <div class="svc reveal img-bg"><img src="https://images.unsplash.com/photo-1681717166573-f71589207785?auto=format&fit=crop&w=700&q=75" alt="Haldi Mehndi" loading="lazy"><div class="svc-body"><div class="ic"><i class="fa-solid fa-hand-sparkles"></i></div><h3>Haldi & Mehndi</h3><p>Vibrant pre-wedding setups, mehndi artists, dhol, photo booths & games.</p></div></div>
+      <div class="svc reveal img-bg"><img src="https://images.unsplash.com/photo-1655459765544-39065b741a9e?auto=format&fit=crop&w=700&q=75" alt="Sangeet" loading="lazy"><div class="svc-body"><div class="ic"><i class="fa-solid fa-music"></i></div><h3>Sangeet & Entertainment</h3><p>Choreographers, DJs, live bands, anchors, celebrity & artist management.</p></div></div>
+      <div class="svc reveal img-bg"><img src="https://images.unsplash.com/photo-1525441273400-056e9c7517b3?auto=format&fit=crop&w=700&q=75" alt="Catering" loading="lazy"><div class="svc-body"><div class="ic"><i class="fa-solid fa-utensils"></i></div><h3>Catering & Hospitality</h3><p>Multi-cuisine menus, live counters, guest RSVP, hotel & travel management.</p></div></div>
+      <div class="svc reveal img-bg"><img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=700&q=75" alt="Corporate events" loading="lazy"><div class="svc-body"><div class="ic"><i class="fa-solid fa-briefcase"></i></div><h3>Corporate Events</h3><p>Conferences, product launches, annual days, award nights & dealer meets.</p></div></div>
+      <div class="svc reveal img-bg"><img src="https://images.unsplash.com/photo-1569930784237-ea65a2f40a83?auto=format&fit=crop&w=700&q=75" alt="Birthday parties" loading="lazy"><div class="svc-body"><div class="ic"><i class="fa-solid fa-cake-candles"></i></div><h3>Birthdays & Anniversaries</h3><p>Theme birthdays, baby showers, anniversaries, engagements & kitty parties.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Rituals -->
+<section class="rituals">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="script">Har Rasam, Perfect</span>
+      <h2>Every Ritual, Beautifully Managed</h2>
+      <p>We plan every function of the big fat Indian wedding – swipe to explore.</p>
+    </div>
+    <div class="ritual-track reveal">
+      <div class="ritual"><div class="num">01</div><i class="fa-solid fa-handshake"></i><h4>Roka & Sagai</h4><p>Elegant engagement ceremonies with ring platforms & décor.</p></div>
+      <div class="ritual"><div class="num">02</div><i class="fa-solid fa-sun"></i><h4>Haldi</h4><p>Marigold-filled yellow setups, flower showers & fun props.</p></div>
+      <div class="ritual"><div class="num">03</div><i class="fa-solid fa-hand-holding-heart"></i><h4>Mehndi</h4><p>Boho lounges, expert artists, live music & chaat counters.</p></div>
+      <div class="ritual"><div class="num">04</div><i class="fa-solid fa-microphone-lines"></i><h4>Sangeet</h4><p>Stage, lights, sound, choreography & performances.</p></div>
+      <div class="ritual"><div class="num">05</div><i class="fa-solid fa-horse"></i><h4>Baraat</h4><p>Ghodi, vintage car, dhol, band baaja & fireworks entry.</p></div>
+      <div class="ritual"><div class="num">06</div><i class="fa-solid fa-fire"></i><h4>Pheras</h4><p>Traditional mandap, pandit ji arrangements & varmala.</p></div>
+      <div class="ritual"><div class="num">07</div><i class="fa-solid fa-champagne-glasses"></i><h4>Reception</h4><p>Grand stage, gourmet dinner & glamorous couple entry.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Why Us -->
+<section id="why">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="script">Why Choose Us</span>
+      <h2>The Shubh Utsav Promise</h2>
+      <div class="divider"><i class="fa-solid fa-diamond"></i></div>
+    </div>
+    <div class="why-grid">
+      <div class="why reveal"><i class="fa-solid fa-user-tie"></i><h4>Dedicated Planner</h4><p>One single point of contact who knows every detail of your event.</p></div>
+      <div class="why reveal"><i class="fa-solid fa-indian-rupee-sign"></i><h4>Transparent Pricing</h4><p>Clear quotations, no hidden charges, packages for every budget.</p></div>
+      <div class="why reveal"><i class="fa-solid fa-wand-magic-sparkles"></i><h4>Creative Themes</h4><p>Royal, floral, pastel, boho or traditional – décor designed just for you.</p></div>
+      <div class="why reveal"><i class="fa-solid fa-people-group"></i><h4>Expert Team</h4><p>Experienced planners, decorators, chefs & on-ground coordinators.</p></div>
+      <div class="why reveal"><i class="fa-solid fa-clock"></i><h4>On-Time Execution</h4><p>Detailed run-sheets so every function starts and ends on time.</p></div>
+      <div class="why reveal"><i class="fa-solid fa-shield-heart"></i><h4>Stress-Free Family</h4><p>We handle guests, vendors & logistics – your family enjoys the wedding.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Destinations -->
+<section class="dest" id="destinations">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="script">Destination Weddings</span>
+      <h2>Say "I Do" at India's Dreamiest Venues</h2>
+      <div class="divider"><i class="fa-solid fa-diamond"></i></div>
+    </div>
+    <div class="dest-grid">
+      <div class="d-card big reveal zoom img-bg"><img src="https://images.unsplash.com/photo-1772127822514-682aeffcc0d3?auto=format&fit=crop&w=1000&q=75" alt="Udaipur palace wedding" loading="lazy"><span><b>Udaipur & Jaipur</b><small>ROYAL PALACES • FORTS</small></span></div>
+      <div class="d-card reveal zoom img-bg"><img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=700&q=75" alt="Goa beach wedding" loading="lazy"><span><b>Goa</b><small>BEACH WEDDINGS</small></span></div>
+      <div class="d-card reveal zoom img-bg"><img src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&w=700&q=75" alt="Kerala wedding" loading="lazy"><span><b>Kerala</b><small>BACKWATERS</small></span></div>
+      <div class="d-card wide reveal zoom img-bg"><img src="https://images.unsplash.com/photo-1735052712464-9d24b69be5f5?auto=format&fit=crop&w=900&q=75" alt="Hill wedding" loading="lazy"><span><b>Rishikesh • Mussoorie • Jim Corbett</b><small>HILLS & RESORTS</small></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Packages -->
+<section id="packages">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="script">Our Packages</span>
+      <h2>Plans for Every Celebration</h2>
+      <div class="divider"><i class="fa-solid fa-diamond"></i></div>
+      <p>Indicative starting prices – final quote depends on guests, city & venue.</p>
+    </div>
+    <div class="pkg-grid">
+      <div class="pkg reveal">
+        <h3>Silver</h3><p class="sub">Intimate weddings & functions</p>
+        <div class="price">₹2.5 L<small>+ onwards</small></div><p class="sub">Up to 150 guests</p>
+        <ul>
+          <li><i class="fa-solid fa-check"></i>Wedding planning & coordination</li>
+          <li><i class="fa-solid fa-check"></i>Stage & mandap décor</li>
+          <li><i class="fa-solid fa-check"></i>Haldi & Mehndi setup</li>
+          <li><i class="fa-solid fa-check"></i>DJ & sound system</li>
+          <li><i class="fa-solid fa-check"></i>Vendor management</li>
+        </ul>
+        <a href="#contact" class="btn btn-maroon" data-pkg="Silver">Get Quote</a>
+      </div>
+      <div class="pkg pop reveal">
+        <span class="tag">MOST POPULAR</span>
+        <h3>Gold</h3><p class="sub">Complete wedding experience</p>
+        <div class="price">₹7.5 L<small>+ onwards</small></div><p class="sub">Up to 400 guests</p>
+        <ul>
+          <li><i class="fa-solid fa-check"></i>Everything in Silver</li>
+          <li><i class="fa-solid fa-check"></i>Theme décor for all functions</li>
+          <li><i class="fa-solid fa-check"></i>Sangeet with choreographer</li>
+          <li><i class="fa-solid fa-check"></i>Catering & guest hospitality</li>
+          <li><i class="fa-solid fa-check"></i>Photography & cinematography</li>
+          <li><i class="fa-solid fa-check"></i>Baraat with dhol & ghodi</li>
+        </ul>
+        <a href="#contact" class="btn btn-gold" data-pkg="Gold">Get Quote</a>
+      </div>
+      <div class="pkg reveal">
+        <h3>Platinum</h3><p class="sub">Royal & destination weddings</p>
+        <div class="price">₹20 L<small>+ onwards</small></div><p class="sub">Unlimited scale</p>
+        <ul>
+          <li><i class="fa-solid fa-check"></i>Everything in Gold</li>
+          <li><i class="fa-solid fa-check"></i>Palace / resort venue booking</li>
+          <li><i class="fa-solid fa-check"></i>Celebrity artist & anchor</li>
+          <li><i class="fa-solid fa-check"></i>Guest travel, stay & welcome kits</li>
+          <li><i class="fa-solid fa-check"></i>Grand fireworks & couple entry</li>
+        </ul>
+        <a href="#contact" class="btn btn-maroon" data-pkg="Platinum">Get Quote</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Process -->
+<section class="process">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="script">How We Work</span>
+      <h2>Your Journey With Us</h2>
+      <div class="divider"><i class="fa-solid fa-diamond"></i></div>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="circle"><i class="fa-solid fa-comments"></i><b>1</b></div><h4>Free Consultation</h4><p>Share your dates, city, guest count & dream vision.</p></div>
+      <div class="step reveal"><div class="circle"><i class="fa-solid fa-pen-ruler"></i><b>2</b></div><h4>Plan & Design</h4><p>We create themes, budgets, moodboards & timelines.</p></div>
+      <div class="step reveal"><div class="circle"><i class="fa-solid fa-handshake-angle"></i><b>3</b></div><h4>Book & Prepare</h4><p>Venue, vendors, artists & guest logistics locked in.</p></div>
+      <div class="step reveal"><div class="circle"><i class="fa-solid fa-champagne-glasses"></i><b>4</b></div><h4>Celebrate!</h4><p>Our on-ground team executes while you enjoy every moment.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section id="gallery">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="script">Our Portfolio</span>
+      <h2>Moments We've Created</h2>
+      <div class="divider"><i class="fa-solid fa-diamond"></i></div>
+    </div>
+    <div class="filters reveal">
+      <button class="active" data-f="all">All</button>
+      <button data-f="wedding">Wedding</button>
+      <button data-f="haldi">Haldi & Mehndi</button>
+      <button data-f="decor">Décor</button>
+      <button data-f="party">Parties</button>
+    </div>
+    <div class="gallery" id="gallery-grid">
+      <div class="g-item img-bg" data-c="wedding"><img src="https://images.unsplash.com/photo-1610173827043-9db50e0d8ef9?auto=format&fit=crop&w=600&q=75" alt="Newlywed couple" loading="lazy"></div>
+      <div class="g-item img-bg" data-c="haldi"><img src="https://images.unsplash.com/photo-1681717075175-19feb7a6f664?auto=format&fit=crop&w=600&q=75" alt="Haldi ceremony" loading="lazy"></div>
+      <div class="g-item img-bg" data-c="decor"><img src="https://images.unsplash.com/photo-1783188223242-07c15cabbf18?auto=format&fit=crop&w=600&q=75" alt="Wedding stage décor" loading="lazy"></div>
+      <div class="g-item img-bg" data-c="wedding"><img src="https://images.unsplash.com/photo-1727430256509-0f897d6f4765?auto=format&fit=crop&w=600&q=75" alt="Ring exchange" loading="lazy"></div>
+      <div class="g-item img-bg" data-c="haldi"><img src="https://images.unsplash.com/photo-1698460918119-7359a8a945a0?auto=format&fit=crop&w=600&q=75" alt="Mehndi ceremony" loading="lazy"></div>
+      <div class="g-item img-bg" data-c="party"><img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=600&q=75" alt="Party with sparklers" loading="lazy"></div>
+      <div class="g-item img-bg" data-c="wedding"><img src="https://images.unsplash.com/photo-1587271315307-eaebc181c749?auto=format&fit=crop&w=600&q=75" alt="Bride with jewellery" loading="lazy"></div>
+      <div class="g-item img-bg" data-c="decor"><img src="https://images.unsplash.com/photo-1769812343353-ae6ca1250bc2?auto=format&fit=crop&w=600&q=75" alt="Candlelit reception table" loading="lazy"></div>
+      <div class="g-item img-bg" data-c="haldi"><img src="https://images.unsplash.com/photo-1703044412297-166a93480d1f?auto=format&fit=crop&w=600&q=75" alt="Bride enjoying Haldi" loading="lazy"></div>
+      <div class="g-item img-bg" data-c="wedding"><img src="https://images.unsplash.com/photo-1630526720753-aa4e71acf67d?auto=format&fit=crop&w=600&q=75" alt="Bride and groom" loading="lazy"></div>
+      <div class="g-item img-bg" data-c="decor"><img src="https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=600&q=75" alt="Floral decoration" loading="lazy"></div>
+      <div class="g-item img-bg" data-c="party"><img src="https://images.unsplash.com/photo-1699730185428-d11054059c7f?auto=format&fit=crop&w=600&q=75" alt="Birthday celebration" loading="lazy"></div>
+      <div class="g-item img-bg" data-c="wedding"><img src="https://images.unsplash.com/photo-1722952934708-749c22eb2e58?auto=format&fit=crop&w=600&q=75" alt="Groom with garlands" loading="lazy"></div>
+      <div class="g-item img-bg" data-c="haldi"><img src="https://images.unsplash.com/photo-1621801306185-8c0ccf9c8eb8?auto=format&fit=crop&w=600&q=75" alt="Bridal henna" loading="lazy"></div>
+      <div class="g-item img-bg" data-c="decor"><img src="https://images.unsplash.com/photo-1772127822552-ce9ef537bdcf?auto=format&fit=crop&w=600&q=75" alt="Haldi décor" loading="lazy"></div>
+      <div class="g-item img-bg" data-c="party"><img src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?auto=format&fit=crop&w=600&q=75" alt="DJ night" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<div class="lightbox" id="lightbox">
+  <button class="lb-btn lb-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+  <button class="lb-btn lb-prev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+  <img src="" alt="">
+  <button class="lb-btn lb-next" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+</div>
+
+<!-- CTA band -->
+<section class="cta-band">
+  <div class="container reveal zoom">
+    <span class="script">Ready to Celebrate?</span>
+    <h2>Let's Plan Your Dream Wedding Together</h2>
+    <p>Get a free consultation and a customised quotation within 24 hours. Limited dates available for the upcoming wedding season!</p>
+    <div class="hero-btns" style="justify-content:center">
+      <a href="tel:+916393737192" class="btn btn-gold"><i class="fa-solid fa-phone"></i> Call +91 6393737192</a>
+      <a href="https://wa.me/916393737192?text=Hi%2C%20I%20want%20a%20free%20consultation" target="_blank" class="btn btn-outline"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section id="testimonials">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="script">Kind Words</span>
+      <h2>What Our Couples Say</h2>
+      <div class="divider"><i class="fa-solid fa-diamond"></i></div>
+    </div>
+    <div class="testi-wrap reveal">
+      <div class="testi-track" id="testiTrack">
+        <div class="testi"><div class="q">“</div><p>From Haldi to Reception, every function looked like a movie set. Our families didn't have to worry about a single thing. Truly the best decision we made!</p><div class="who"><div class="av">PR</div><div><b>Priya & Rohan</b><small>Udaipur Destination Wedding</small><div class="stars">★★★★★</div></div></div></div>
+        <div class="testi"><div class="q">“</div><p>The Sangeet night was electric – choreography, lights, DJ, everything was perfect. Guests are still talking about the décor and food!</p><div class="who"><div class="av">AS</div><div><b>Ananya & Siddharth</b><small>Wedding in Delhi NCR</small><div class="stars">★★★★★</div></div></div></div>
+        <div class="testi"><div class="q">“</div><p>They managed our company's annual meet for 600 people flawlessly. Professional team, on-time execution and great value for money.</p><div class="who"><div class="av">VK</div><div><b>Vikas Kumar</b><small>HR Head, Corporate Event</small><div class="stars">★★★★★</div></div></div></div>
+        <div class="testi"><div class="q">“</div><p>Our Goa beach wedding was a dream. Guest travel, hotel rooms, welcome hampers – everything was handled with so much care.</p><div class="who"><div class="av">MN</div><div><b>Meera & Nikhil</b><small>Goa Beach Wedding</small><div class="stars">★★★★★</div></div></div></div>
+      </div>
+      <div class="testi-nav"><button id="tPrev" aria-label="Previous"><i class="fa-solid fa-arrow-left"></i></button><button id="tNext" aria-label="Next"><i class="fa-solid fa-arrow-right"></i></button></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="container faq-grid">
+    <div class="faq-img reveal left img-bg"><img src="https://images.unsplash.com/photo-1610173827043-9db50e0d8ef9?auto=format&fit=crop&w=800&q=75" alt="Indian bride" loading="lazy"></div>
+    <div class="reveal right">
+      <span class="script">FAQ</span>
+      <h2 style="font-size:clamp(1.7rem,3.6vw,2.5rem);color:var(--maroon);margin:8px 0 24px">Frequently Asked Questions</h2>
+      <div class="acc"><button class="acc-h">How early should we book a wedding planner?<i class="fa-solid fa-plus"></i></button><div class="acc-b"><p>Ideally 6–12 months before the wedding, especially for peak season (Nov–Feb) and destination weddings. We also handle last-minute weddings in 4–8 weeks.</p></div></div>
+      <div class="acc"><button class="acc-h">Do you plan weddings outside our city?<i class="fa-solid fa-plus"></i></button><div class="acc-b"><p>Yes! We plan weddings and events across India – Udaipur, Jaipur, Goa, Kerala, Rishikesh, Delhi NCR, Mumbai, Lucknow and 50+ other cities.</p></div></div>
+      <div class="acc"><button class="acc-h">Can you work within our budget?<i class="fa-solid fa-plus"></i></button><div class="acc-b"><p>Absolutely. We customise every package based on your budget, guest count and priorities, with a transparent cost breakdown.</p></div></div>
+      <div class="acc"><button class="acc-h">Can we choose only décor or only one function?<i class="fa-solid fa-plus"></i></button><div class="acc-b"><p>Yes. You can book us for complete planning or for individual services like décor, Haldi/Mehndi, Sangeet, catering or a single event.</p></div></div>
+      <div class="acc"><button class="acc-h">What is the payment process?<i class="fa-solid fa-plus"></i></button><div class="acc-b"><p>A booking advance confirms your dates, and the balance is paid in milestones before the event. All payments come with proper invoices.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="script">Get In Touch</span>
+      <h2>Book Your Free Consultation</h2>
+      <div class="divider"><i class="fa-solid fa-diamond"></i></div>
+    </div>
+    <div class="contact-grid reveal zoom">
+      <div class="contact-info">
+        <span class="script">Shubh Utsav</span>
+        <h3>Let's Talk About Your Big Day</h3>
+        <p>Fill in the form or reach us directly – our planner will get back to you within 24 hours.</p>
+        <div class="ci"><i class="fa-solid fa-phone"></i><div><small>Call Us</small><a href="tel:+916393737192">+916393737192</a></div></div>
+        <div class="ci"><i class="fa-brands fa-whatsapp"></i><div><small>WhatsApp</small><a href="https://wa.me/916393737192" target="_blank">+916393737192</a></div></div>
+        <div class="ci"><i class="fa-solid fa-envelope"></i><div><small>Email</small><a href="mailto:hello@shubhutsav.in">hello@shubhutsav.in</a></div></div>
+        <div class="ci"><i class="fa-solid fa-clock"></i><div><small>Working Hours</small>Mon – Sun, 9:00 AM – 9:00 PM</div></div>
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+        </div>
+      </div>
+      <form id="enquiry">
+        <h3>Send an Enquiry</h3>
+        <div class="field"><label>Your Name *</label><input type="text" id="fName" required placeholder="Full name"></div>
+        <div class="field"><label>Phone *</label><input type="tel" id="fPhone" required placeholder="10-digit mobile" pattern="[0-9+ ]{10,14}"></div>
+        <div class="field"><label>Event Type</label>
+          <select id="fType"><option>Wedding</option><option>Destination Wedding</option><option>Engagement / Roka</option><option>Haldi / Mehndi / Sangeet</option><option>Birthday / Anniversary</option><option>Corporate Event</option><option>Other</option></select></div>
+        <div class="field"><label>Event Date</label><input type="date" id="fDate"></div>
+        <div class="field"><label>City / Venue</label><input type="text" id="fCity" placeholder="e.g. Jaipur"></div>
+        <div class="field"><label>Guests & Budget</label>
+          <select id="fBudget"><option>Under ₹3 Lakh</option><option>₹3 – 8 Lakh</option><option>₹8 – 20 Lakh</option><option>₹20 Lakh+</option></select></div>
+        <div class="field full"><label>Message</label><textarea id="fMsg" rows="3" placeholder="Tell us about your dream event..."></textarea></div>
+        <button type="submit" class="btn btn-maroon"><i class="fa-brands fa-whatsapp"></i> Send Enquiry on WhatsApp</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container f-grid">
+    <div>
+      <a href="#home" class="logo" style="margin-bottom:18px"><div class="logo-mark">SU</div><div><b>Shubh Utsav</b><small>Weddings & Events</small></div></a>
+      <p style="font-size:.92rem">Creating royal, joyful and stress-free weddings & events across India. Your celebration, our passion.</p>
+    </div>
+    <div><h4>Quick Links</h4><ul><li><a href="#about">About Us</a></li><li><a href="#services">Services</a></li><li><a href="#packages">Packages</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#contact">Contact</a></li></ul></div>
+    <div><h4>Services</h4><ul><li><a href="#services">Wedding Planning</a></li><li><a href="#destinations">Destination Weddings</a></li><li><a href="#services">Décor & Themes</a></li><li><a href="#services">Corporate Events</a></li><li><a href="#services">Birthday Parties</a></li></ul></div>
+    <div><h4>Contact</h4><ul>
+      <li><i class="fa-solid fa-phone" style="color:var(--gold);margin-right:8px"></i><a href="tel:+916393737192">+91 63937 37192</a></li>
+      <li><i class="fa-brands fa-whatsapp" style="color:var(--gold);margin-right:8px"></i><a href="https://wa.me/916393737192" target="_blank">Chat on WhatsApp</a></li>
+      <li><i class="fa-solid fa-envelope" style="color:var(--gold);margin-right:8px"></i>hello@shubhutsav.in</li>
+      <li><i class="fa-solid fa-location-dot" style="color:var(--gold);margin-right:8px"></i>Serving Pan India</li>
+    </ul></div>
+  </div>
+  <div class="f-bottom">© <span id="yr"></span> Shubh Utsav Weddings & Events. All rights reserved. | Made with <i class="fa-solid fa-heart" style="color:#e0475e"></i> in India</div>
+</footer>
+
+<!-- Floating buttons -->
+<div class="float-btns">
+  <a href="https://wa.me/916393737192?text=Hello%2C%20I%27m%20interested%20in%20your%20wedding%20%26%20event%20planning%20services." target="_blank" class="fb wa" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i><span class="tip">Chat on WhatsApp</span></a>
+  <a href="tel:+916393737192" class="fb call" aria-label="Call"><i class="fa-solid fa-phone"></i><span class="tip">Call +91 63937 37192</span></a>
+</div>
+<button class="to-top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script>
+const WA = "916393737192";
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+// Image fallback
+document.querySelectorAll('img').forEach(img => img.addEventListener('error', () => { img.style.opacity = 0; }));
+
+// Preloader
+window.addEventListener('load', () => setTimeout(() => document.getElementById('preloader').classList.add('hide'), 400));
+setTimeout(() => document.getElementById('preloader').classList.add('hide'), 3500);
+
+// Header scroll + active link + to-top
+const header = document.getElementById('header'), toTop = document.getElementById('toTop');
+const links = document.querySelectorAll('.nav-links a:not(.nav-cta)');
+const sections = [...links].map(a => document.querySelector(a.getAttribute('href')));
+window.addEventListener('scroll', () => {
+  const y = window.scrollY;
+  header.classList.toggle('scrolled', y > 60);
+  toTop.classList.toggle('show', y > 600);
+  let cur = 0;
+  sections.forEach((s, i) => { if (s && s.offsetTop - 140 <= y) cur = i; });
+  links.forEach((l, i) => l.classList.toggle('active', i === cur));
+});
+toTop.onclick = () => window.scrollTo({ top: 0 });
+
+// Mobile menu
+const hb = document.getElementById('hamburger'), mm = document.getElementById('mobileMenu');
+const closeMenu = () => { hb.classList.remove('open'); mm.classList.remove('open'); document.body.style.overflow = ''; };
+hb.onclick = () => { hb.classList.add('open'); mm.classList.add('open'); document.body.style.overflow = 'hidden'; };
+document.getElementById('mmClose').onclick = closeMenu;
+mm.addEventListener('click', e => { if (e.target === mm) closeMenu(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
+mm.querySelectorAll('a[href^="#"]').forEach((a, i) => { a.style.transitionDelay = (i * 0.05 + .2) + 's'; a.onclick = closeMenu; });
+
+// Hero slider
+const slides = document.querySelectorAll('.slide'), dotsWrap = document.getElementById('dots');
+let si = 0, sTimer;
+slides.forEach((_, i) => { const b = document.createElement('button'); b.setAttribute('aria-label', 'Slide ' + (i + 1)); b.onclick = () => go(i, true); dotsWrap.appendChild(b); });
+const dots = dotsWrap.querySelectorAll('button');
+function go(n, manual) {
+  slides[si].classList.remove('active'); dots[si].classList.remove('active');
+  si = (n + slides.length) % slides.length;
+  slides[si].classList.add('active'); dots[si].classList.add('active');
+  if (manual) { clearInterval(sTimer); sTimer = setInterval(() => go(si + 1), 6000); }
+}
+dots[0].classList.add('active');
+sTimer = setInterval(() => go(si + 1), 6000);
+
+// Typing effect
+const words = ["Royal Weddings", "Destination Weddings", "Dreamy Sangeets", "Grand Receptions", "Memorable Events"];
+const typed = document.getElementById('typed');
+let wi = 0, ci = words[0].length, del = true;
+function type() {
+  const w = words[wi];
+  typed.textContent = w.slice(0, ci);
+  if (del) { ci--; if (ci < 0) { del = false; wi = (wi + 1) % words.length; ci = 0; } }
+  else { ci++; if (ci > words[wi].length) { del = true; setTimeout(type, 1800); return; } }
+  setTimeout(type, del ? 45 : 95);
+}
+setTimeout(type, 2500);
+
+// Falling petals
+const petals = document.getElementById('petals');
+function petal() {
+  if (document.hidden) return;
+  const p = document.createElement('div');
+  p.className = 'petal' + (Math.random() > .5 ? ' g' : '');
+  p.style.left = Math.random() * 100 + '%';
+  p.style.setProperty('--x', (Math.random() * 200 - 100) + 'px');
+  const d = 6 + Math.random() * 6;
+  p.style.animationDuration = d + 's';
+  p.style.transform = `scale(${.6 + Math.random() * .7})`;
+  petals.appendChild(p);
+  setTimeout(() => p.remove(), d * 1000);
+}
+setInterval(petal, window.innerWidth < 600 ? 700 : 350);
+
+// Reveal on scroll + counters
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    e.target.classList.add('in');
+    e.target.querySelectorAll('.count').forEach(c => {
+      const to = +c.dataset.to; let n = 0; const step = Math.max(1, Math.ceil(to / 70));
+      const t = setInterval(() => { n += step; if (n >= to) { n = to; clearInterval(t); } c.textContent = n.toLocaleString('en-IN'); }, 25);
+    });
+    io.unobserve(e.target);
+  });
+}, { threshold: .15 });
+document.querySelectorAll('.reveal').forEach((el, i) => {
+  const sib = [...el.parentElement.children].filter(c => c.classList.contains('reveal'));
+  el.style.transitionDelay = (sib.indexOf(el) % 4) * 0.12 + 's';
+  io.observe(el);
+});
+
+// Gallery filter + lightbox
+const gItems = [...document.querySelectorAll('.g-item')];
+document.querySelectorAll('.filters button').forEach(b => b.onclick = () => {
+  document.querySelector('.filters .active').classList.remove('active'); b.classList.add('active');
+  gItems.forEach(g => g.classList.toggle('hide', b.dataset.f !== 'all' && g.dataset.c !== b.dataset.f));
+});
+const lb = document.getElementById('lightbox'), lbImg = lb.querySelector('img');
+let li = 0;
+const visible = () => gItems.filter(g => !g.classList.contains('hide'));
+function showLb(i) { const v = visible(); li = (i + v.length) % v.length; lbImg.src = v[li].querySelector('img').src.replace('w=600', 'w=1600'); }
+gItems.forEach(g => g.onclick = () => { showLb(visible().indexOf(g)); lb.classList.add('open'); });
+lb.querySelector('.lb-close').onclick = () => lb.classList.remove('open');
+lb.querySelector('.lb-prev').onclick = e => { e.stopPropagation(); showLb(li - 1); };
+lb.querySelector('.lb-next').onclick = e => { e.stopPropagation(); showLb(li + 1); };
+lb.onclick = e => { if (e.target === lb) lb.classList.remove('open'); };
+document.addEventListener('keydown', e => {
+  if (!lb.classList.contains('open')) return;
+  if (e.key === 'Escape') lb.classList.remove('open');
+  if (e.key === 'ArrowLeft') showLb(li - 1);
+  if (e.key === 'ArrowRight') showLb(li + 1);
+});
+
+// Testimonials slider
+const track = document.getElementById('testiTrack'), tCount = track.children.length;
+let ti = 0, tTimer;
+const tGo = n => { ti = (n + tCount) % tCount; track.style.transform = `translateX(-${ti * 100}%)`; };
+const tAuto = () => { clearInterval(tTimer); tTimer = setInterval(() => tGo(ti + 1), 5500); };
+document.getElementById('tPrev').onclick = () => { tGo(ti - 1); tAuto(); };
+document.getElementById('tNext').onclick = () => { tGo(ti + 1); tAuto(); };
+let tx = 0;
+track.addEventListener('touchstart', e => tx = e.touches[0].clientX, { passive: true });
+track.addEventListener('touchend', e => { const d = e.changedTouches[0].clientX - tx; if (Math.abs(d) > 50) { tGo(ti + (d < 0 ? 1 : -1)); tAuto(); } });
+tAuto();
+
+// FAQ accordion
+document.querySelectorAll('.acc').forEach(a => a.querySelector('.acc-h').onclick = () => {
+  const open = a.classList.contains('open');
+  document.querySelectorAll('.acc').forEach(x => { x.classList.remove('open'); x.querySelector('.acc-b').style.maxHeight = null; });
+  if (!open) { a.classList.add('open'); const b = a.querySelector('.acc-b'); b.style.maxHeight = b.scrollHeight + 'px'; }
+});
+document.querySelector('.acc .acc-h').click();
+
+// Package buttons prefill
+document.querySelectorAll('[data-pkg]').forEach(b => b.addEventListener('click', () => {
+  document.getElementById('fMsg').value = `I'm interested in the ${b.dataset.pkg} package.`;
+}));
+
+// Enquiry form -> WhatsApp
+document.getElementById('enquiry').addEventListener('submit', e => {
+  e.preventDefault();
+  const v = id => document.getElementById(id).value.trim();
+  const msg = `*New Enquiry – Shubh Utsav*%0A` +
+    `Name: ${encodeURIComponent(v('fName'))}%0A` +
+    `Phone: ${encodeURIComponent(v('fPhone'))}%0A` +
+    `Event: ${encodeURIComponent(v('fType'))}%0A` +
+    `Date: ${encodeURIComponent(v('fDate') || 'Not decided')}%0A` +
+    `City: ${encodeURIComponent(v('fCity') || '-')}%0A` +
+    `Budget: ${encodeURIComponent(v('fBudget'))}%0A` +
+    `Message: ${encodeURIComponent(v('fMsg') || '-')}`;
+  window.open(`https://wa.me/${WA}?text=${msg}`, '_blank');
+});
+</script>
+</body>
+</html>
