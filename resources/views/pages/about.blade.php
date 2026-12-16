@@ -15,6 +15,7 @@
   </div>
 </section>
 @include('partials.about', ['showButton' => false])
+@include('partials.heritage')
 @include('partials.stats', ['plain' => true])
 @include('partials.why')
 @include('partials.process')

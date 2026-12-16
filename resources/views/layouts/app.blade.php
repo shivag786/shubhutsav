@@ -10,15 +10,18 @@
 <meta property="og:description" content="@yield('meta_description', setting('meta_description'))">
 <meta property="og:type" content="website">
 @hasSection('og_image')<meta property="og:image" content="@yield('og_image')">@endif
-<meta name="theme-color" content="#4a0819">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%237a0f2b' stroke='%23d4a24c' stroke-width='3'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Arial' font-weight='700' font-size='24' fill='%23d4a24c'%3E{{ setting('logo_text', 'SU') }}%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#0b0a08">
+<link rel="icon" type="image/png" href="{{ asset('images/logo-mark.png') }}">
+<link rel="apple-touch-icon" href="{{ asset('images/logo-mark.png') }}">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Jost:wght@300;400;500;600&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <link rel="stylesheet" href="{{ asset('css/site.css') }}?v={{ filemtime(public_path('css/site.css')) }}">
 @stack('head')
 </head>
 <body>
 
-<div id="preloader"><div class="loader-ring"></div><span class="loader-text">{{ setting('logo_text', 'SU') }}</span></div>
+<div id="preloader"><div class="loader-ring"></div><img class="loader-logo" src="{{ asset('images/logo-mark.png') }}" alt=""></div>
 
 @php
   $nav = [
@@ -37,7 +40,7 @@
   </div>
   <div class="container">
     <nav>
-      <a href="{{ route('home') }}" class="logo"><div class="logo-mark">{{ setting('logo_text', 'SU') }}</div><div><b>{{ $siteName }}</b><small>{{ setting('tagline', 'Weddings & Events') }}</small></div></a>
+      <a href="{{ route('home') }}" class="logo"><img src="{{ asset('images/logo.png') }}" alt="{{ $siteName }}" class="logo-img"></a>
       <ul class="nav-links">
         @foreach ($nav as [$r, $label])
           @if ($r === 'services.index' && $navServices->count())
@@ -72,10 +75,10 @@
 
 @yield('content')
 
-<footer>
+<footer class="has-mandir">
   <div class="container f-grid">
     <div>
-      <a href="{{ route('home') }}" class="logo" style="margin-bottom:18px"><div class="logo-mark">{{ setting('logo_text', 'SU') }}</div><div><b>{{ $siteName }}</b><small>{{ setting('tagline', 'Weddings & Events') }}</small></div></a>
+      <a href="{{ route('home') }}" class="logo" style="margin-bottom:18px"><img src="{{ asset('images/logo.png') }}" alt="{{ $siteName }}" class="logo-img logo-img-lg"></a>
       <p style="font-size:.92rem">{{ setting('footer_about') }}</p>
       <div class="socials" style="margin-top:22px">
         @foreach (['instagram' => 'fa-instagram', 'facebook' => 'fa-facebook-f', 'youtube' => 'fa-youtube', 'pinterest' => 'fa-pinterest-p'] as $k => $ic)

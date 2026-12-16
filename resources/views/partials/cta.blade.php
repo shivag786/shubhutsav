@@ -1,4 +1,4 @@
-<section class="cta-band" style="background-image:linear-gradient(rgba(74,8,25,.82),rgba(74,8,25,.82)),url('{{ img_url(setting('cta_image')) }}')">
+<section class="cta-band" style="background-image:linear-gradient(rgba(11,10,8,.8),rgba(11,10,8,.85)),url('{{ img_url(setting('cta_image')) }}')">
   <div class="container reveal zoom">
     <span class="script">{{ setting('cta_kicker', 'Ready to Celebrate?') }}</span>
     <h2>{{ setting('cta_title', "Let's Plan Your Dream Wedding Together") }}</h2>
