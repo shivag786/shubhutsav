@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="csrf-token" content="{{ csrf_token() }}">
 <meta name="robots" content="noindex,nofollow">
-<title>@yield('title', 'Dashboard') · {{ setting('site_name', 'Shubh Utsav') }} Admin</title>
+<title>@yield('title', 'Dashboard') · {{ setting('site_name', 'Surendra Events') }} Admin</title>
+<link rel="icon" type="image/png" href="{{ asset('images/logo-mark.png') }}">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <link rel="stylesheet" href="{{ asset('css/admin.css') }}?v={{ filemtime(public_path('css/admin.css')) }}">
 @stack('head')
@@ -43,7 +44,7 @@
 @endphp
 <div class="adm">
   <aside class="side" id="side">
-    <a href="{{ route('admin.dashboard') }}" class="side-brand"><div class="mk">{{ setting('logo_text', 'SU') }}</div><div><b>{{ setting('site_name', 'Shubh Utsav') }}</b><small>Admin Panel</small></div></a>
+    <a href="{{ route('admin.dashboard') }}" class="side-brand"><div class="mk" style="padding:0;overflow:hidden"><img src="{{ asset('images/logo-mark.png') }}" alt="" style="width:100%;height:100%;object-fit:cover"></div><div><b>{{ setting('site_name', 'Surendra Events') }}</b><small>Admin Panel</small></div></a>
     <nav class="side-nav">
       @foreach ($menu as $group => $items)
         <div class="lbl">{{ $group }}</div>
@@ -56,7 +57,7 @@
         @endforeach
       @endforeach
     </nav>
-    <div class="side-foot">© {{ date('Y') }} {{ setting('site_name', 'Shubh Utsav') }}</div>
+    <div class="side-foot">© {{ date('Y') }} {{ setting('site_name', 'Surendra Events') }}</div>
   </aside>
   <div class="overlay" id="overlay"></div>
 

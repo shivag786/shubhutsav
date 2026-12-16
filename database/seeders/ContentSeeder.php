@@ -32,12 +32,12 @@ class ContentSeeder extends Seeder
 
         /* ---------------- Settings ---------------- */
         Setting::put([
-            'site_name' => 'Shubh Utsav',
-            'tagline' => 'Weddings & Events',
-            'logo_text' => 'SU',
-            'topbar_text' => 'Weddings & Events Across India',
+            'site_name' => 'Surendra Events',
+            'tagline' => 'Plan • Decorate • Celebrate',
+            'logo_text' => 'SE',
+            'topbar_text' => 'Orchha, Jhansi • Weddings & Events Across India',
             'footer_about' => 'Creating royal, joyful and stress-free weddings & events across India. Your celebration, our passion.',
-            'copyright' => 'Shubh Utsav Weddings & Events. All rights reserved.',
+            'copyright' => 'Surendra Events, Orchha. All rights reserved.',
             'phone' => '916393737192',
             'phone_display' => '+91 63937 37192',
             'whatsapp' => '916393737192',
@@ -61,7 +61,7 @@ class ContentSeeder extends Seeder
             'cta_text' => 'Get a free consultation and a customised quotation within 24 hours. Limited dates available for the upcoming wedding season!',
             'about_kicker' => 'About Us',
             'about_title' => 'Turning Your Dreams into Timeless Celebrations',
-            'about_text' => "Shubh Utsav is a full-service wedding & event planning company that blends Indian traditions with modern luxury. Whether it's an intimate Haldi at home or a 1,000-guest royal wedding in Udaipur, our team handles every detail so you can simply enjoy the moment.\nFrom venue scouting, décor and catering to artist management, guest hospitality and photography – one team, one call, zero stress.",
+            'about_text' => "Surendra Events is a full-service wedding & event planning company that blends Indian traditions with modern luxury. Whether it's an intimate Haldi at home or a 1,000-guest royal wedding in Udaipur, our team handles every detail so you can simply enjoy the moment.\nFrom venue scouting, décor and catering to artist management, guest hospitality and photography – one team, one call, zero stress.",
             'experience_years' => '10+',
             'about_hero_text' => 'A passionate team of planners, designers and hospitality experts who have spent a decade turning family dreams into celebrations people remember for a lifetime.',
             'mission' => 'To make every family feel like a guest at their own celebration by handling every detail with care, creativity and complete transparency.',
@@ -81,9 +81,9 @@ class ContentSeeder extends Seeder
             'contact_hero_image' => $this->u('1587271407850-8d438ca9fdf2', 1920),
             'event_types' => "Wedding\nDestination Wedding\nEngagement / Roka\nHaldi / Mehndi / Sangeet\nBirthday / Anniversary\nCorporate Event\nOther",
             'budget_options' => "Under ₹3 Lakh\n₹3 – 8 Lakh\n₹8 – 20 Lakh\n₹20 Lakh+",
-            'meta_title' => 'Shubh Utsav | Wedding & Event Planners in India',
-            'meta_description' => "Shubh Utsav – India's premium wedding & event planners. Destination weddings, decor, Haldi, Mehndi, Sangeet, catering, corporate events & more. Call +91 63937 37192.",
-            'about_meta' => 'Meet the team behind Shubh Utsav – a decade of royal, joyful and stress-free weddings & events across India.',
+            'meta_title' => 'Surendra Events Orchha | Wedding & Event Planners – Plan • Decorate • Celebrate',
+            'meta_description' => "Surendra Events – India's premium wedding & event planners. Destination weddings, decor, Haldi, Mehndi, Sangeet, catering, corporate events & more. Call +91 63937 37192.",
+            'about_meta' => 'Meet the team behind Surendra Events – a decade of royal, joyful and stress-free weddings & events across India.',
         ]);
 
         /* ---------------- Hero slides ---------------- */
@@ -162,8 +162,8 @@ class ContentSeeder extends Seeder
             Service::create([
                 'title' => $title, 'slug' => Str::slug($title), 'icon' => $icon, 'image' => $this->u($img, 1200),
                 'short_description' => $short,
-                'meta_description' => "{$title} by Shubh Utsav – {$short}",
-                'description' => "<h2>{$title} by Shubh Utsav</h2><p>{$short} Our experienced team brings together creativity, tradition and flawless coordination so that every moment feels effortless for you and your family.</p>"
+                'meta_description' => "{$title} by Surendra Events – {$short}",
+                'description' => "<h2>{$title} by Surendra Events</h2><p>{$short} Our experienced team brings together creativity, tradition and flawless coordination so that every moment feels effortless for you and your family.</p>"
                     ."<p>Every celebration is unique, so we begin with a detailed consultation to understand your vision, guest list, budget and the rituals that matter most. From there, we design a personalised plan and handle every detail end-to-end.</p>"
                     ."<h3>What's Included</h3>{$list}"
                     .'<h3>Why Families Trust Us</h3><p>With 10+ years of experience, 500+ verified vendors and a dedicated on-ground team, we make sure everything starts on time, looks stunning and stays within budget.</p>'
@@ -257,7 +257,7 @@ class ContentSeeder extends Seeder
         ];
         foreach ($posts as $i => [$title, $cat, $img, $excerpt, $body]) {
             Post::create(['title' => $title, 'slug' => Str::slug($title), 'category' => $cat, 'image' => $this->u($img, 1200), 'excerpt' => $excerpt,
-                'body' => $body, 'author' => 'Team Shubh Utsav', 'published_at' => now()->subDays(($i + 1) * 9)->toDateString(), 'meta_description' => $excerpt]);
+                'body' => $body, 'author' => 'Team Surendra Events', 'published_at' => now()->subDays(($i + 1) * 9)->toDateString(), 'meta_description' => $excerpt]);
         }
 
         /* ---------------- Custom pages ---------------- */

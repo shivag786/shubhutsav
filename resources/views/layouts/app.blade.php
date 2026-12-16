@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-@php $siteName = setting('site_name', 'Shubh Utsav'); @endphp
+@php $siteName = setting('site_name', 'Surendra Events'); @endphp
 <title>@hasSection('title')@yield('title') | {{ $siteName }}@else{{ setting('meta_title', $siteName.' | Wedding & Event Planners in India') }}@endif</title>
 <meta name="description" content="@yield('meta_description', setting('meta_description'))">
 <meta property="og:title" content="@yield('title', $siteName)">
@@ -34,7 +34,7 @@
 <header id="header">
   <div class="topbar">
     <div class="container">
-      <div class="tb-left"><i class="fa-solid fa-location-dot"></i>{{ setting('topbar_text', 'Weddings & Events Across India') }}</div>
+      <div class="tb-left"><i class="fa-solid fa-location-dot"></i>{{ setting('topbar_text', 'Orchha, Jhansi • Weddings & Events Across India') }}</div>
       <div><a href="{{ tel_link() }}"><i class="fa-solid fa-phone"></i>{{ setting('phone_display', '+91 63937 37192') }}</a><a href="mailto:{{ setting('email') }}"><i class="fa-solid fa-envelope"></i>{{ setting('email') }}</a></div>
     </div>
   </div>
@@ -105,7 +105,7 @@
       <li><i class="fa-solid fa-clock" style="color:var(--gold);margin-right:8px"></i>{{ setting('hours') }}</li>
     </ul></div>
   </div>
-  <div class="f-bottom">© <span id="yr"></span> {{ setting('copyright', $siteName.' Weddings & Events. All rights reserved.') }} | Made with <i class="fa-solid fa-heart" style="color:#e0475e"></i> in India</div>
+  <div class="f-bottom">© <span id="yr"></span> {{ setting('copyright', $siteName.', Orchha. All rights reserved.') }} | Made with <i class="fa-solid fa-heart" style="color:#e0475e"></i> in India</div>
 </footer>
 
 <div class="float-btns">

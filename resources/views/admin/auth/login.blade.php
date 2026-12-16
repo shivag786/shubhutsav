@@ -4,7 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex,nofollow">
-<title>Admin Login · {{ setting('site_name', 'Shubh Utsav') }}</title>
+<title>Admin Login · {{ setting('site_name', 'Surendra Events') }}</title>
+<link rel="icon" type="image/png" href="{{ asset('images/logo-mark.png') }}">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <link rel="stylesheet" href="{{ asset('css/admin.css') }}?v={{ filemtime(public_path('css/admin.css')) }}">
 </head>
@@ -12,9 +13,9 @@
 <div class="login">
   <div class="login-art">
     <div>
-      <div class="mk">{{ setting('logo_text', 'SU') }}</div>
+      <div class="mk" style="padding:0;overflow:hidden"><img src="{{ asset('images/logo-mark.png') }}" alt="" style="width:100%;height:100%;object-fit:cover"></div>
       <h2>Manage every celebration from one place.</h2>
-      <p>Update your website content, track enquiries and keep your portfolio fresh – all from the {{ setting('site_name', 'Shubh Utsav') }} admin panel.</p>
+      <p>Update your website content, track enquiries and keep your portfolio fresh – all from the {{ setting('site_name', 'Surendra Events') }} admin panel.</p>
     </div>
   </div>
   <div class="login-form">
