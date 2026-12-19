@@ -129,6 +129,16 @@ if (lb && gItems.length) {
   });
 }
 
+// YouTube videos: load the player only when clicked
+$$('.video-frame[data-embed]').forEach(btn => btn.addEventListener('click', () => {
+  const f = document.createElement('iframe');
+  f.src = btn.dataset.embed;
+  f.title = 'YouTube video';
+  f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+  f.allowFullscreen = true;
+  btn.replaceWith(f);
+}, { once: true }));
+
 // Testimonials slider
 const track = $('#testiTrack');
 if (track && track.children.length) {

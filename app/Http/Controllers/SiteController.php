@@ -10,6 +10,7 @@ use App\Models\Page;
 use App\Models\Post;
 use App\Models\Service;
 use App\Models\Slider;
+use App\Models\Video;
 use Illuminate\Http\Request;
 
 class SiteController extends Controller
@@ -20,6 +21,7 @@ class SiteController extends Controller
             'sliders' => Slider::active()->ordered()->get(),
             'services' => Service::active()->where('is_featured', true)->ordered()->take(8)->get(),
             'destinations' => Destination::active()->where('show_on_home', true)->ordered()->take(6)->get(),
+            'videos' => Video::active()->ordered()->get(),
             ...$this->galleryData(12),
         ]);
     }

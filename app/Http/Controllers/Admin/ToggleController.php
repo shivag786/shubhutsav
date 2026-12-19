@@ -18,6 +18,7 @@ class ToggleController extends Controller
         'gallery' => Models\GalleryItem::class,
         'testimonials' => Models\Testimonial::class,
         'faqs' => Models\Faq::class,
+        'videos' => Models\Video::class,
         'posts' => Models\Post::class,
         'pages' => Models\Page::class,
     ];

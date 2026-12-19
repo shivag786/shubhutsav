@@ -40,6 +40,7 @@ Route::prefix('admin')->name('admin.')->group(function () {
             'gallery' => Admin\GalleryItemController::class,
             'testimonials' => Admin\TestimonialController::class,
             'faqs' => Admin\FaqController::class,
+            'videos' => Admin\VideoController::class,
             'posts' => Admin\PostController::class,
             'pages' => Admin\PageController::class,
         ] as $name => $controller) {

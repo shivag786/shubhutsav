@@ -34,6 +34,7 @@
 @include('partials.packages', ['contactOnPage' => true])
 @include('partials.process')
 @include('partials.gallery', ['more' => true])
+@include('partials.videos')
 @include('partials.cta')
 @include('partials.testimonials')
 @include('partials.faq', ['limit' => 5, 'more' => true])

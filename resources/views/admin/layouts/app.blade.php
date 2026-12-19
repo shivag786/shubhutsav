@@ -23,6 +23,7 @@
       ['admin.blocks.index', 'Content Blocks', 'fa-solid fa-cubes'],
       ['admin.testimonials.index', 'Testimonials', 'fa-solid fa-quote-left'],
       ['admin.faqs.index', 'FAQs', 'fa-solid fa-circle-question'],
+      ['admin.videos.index', 'YouTube Videos', 'fa-brands fa-youtube'],
     ],
     'Offerings' => [
       ['admin.services.index', 'Services', 'fa-solid fa-ring'],
