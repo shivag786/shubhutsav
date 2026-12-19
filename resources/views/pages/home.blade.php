@@ -26,6 +26,7 @@
 @include('partials.stats')
 @include('partials.about')
 @include('partials.heritage')
+@include('partials.venues')
 @include('partials.services-grid', ['more' => true])
 @include('partials.rituals')
 @include('partials.why')

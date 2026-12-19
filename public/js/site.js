@@ -107,15 +107,16 @@ $$('.reveal').forEach(el => {
 const gItems = $$('.g-item');
 $$('.filters button').forEach(b => b.onclick = () => {
   $('.filters .active').classList.remove('active'); b.classList.add('active');
-  gItems.forEach(g => g.classList.toggle('hide', b.dataset.f !== 'all' && g.dataset.c !== b.dataset.f));
+  $$('#gallery-grid .g-item').forEach(g => g.classList.toggle('hide', b.dataset.f !== 'all' && g.dataset.c !== b.dataset.f));
 });
 const lb = $('#lightbox');
 if (lb && gItems.length) {
   const lbImg = $('img', lb);
-  let li = 0;
-  const visible = () => gItems.filter(g => !g.classList.contains('hide'));
-  const showLb = i => { const v = visible(); li = (i + v.length) % v.length; const im = $('img', v[li]); lbImg.src = im.dataset.full || im.src; lbImg.alt = im.alt; };
-  gItems.forEach(g => g.onclick = () => { showLb(visible().indexOf(g)); lb.classList.add('open'); });
+  let li = 0, group = [];
+  // Each grid (portfolio, venues) is its own lightbox group
+  const visible = g => [...g.parentElement.children].filter(x => x.classList.contains('g-item') && !x.classList.contains('hide'));
+  const showLb = i => { li = (i + group.length) % group.length; const im = $('img', group[li]); lbImg.src = im.dataset.full || im.src; lbImg.alt = im.alt; };
+  gItems.forEach(g => g.onclick = () => { group = visible(g); showLb(group.indexOf(g)); lb.classList.add('open'); });
   $('.lb-close', lb).onclick = () => lb.classList.remove('open');
   $('.lb-prev', lb).onclick = e => { e.stopPropagation(); showLb(li - 1); };
   $('.lb-next', lb).onclick = e => { e.stopPropagation(); showLb(li + 1); };

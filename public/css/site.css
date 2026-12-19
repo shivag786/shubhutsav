@@ -554,3 +554,11 @@ footer{border-top:1px solid rgba(201,161,74,.35)}
 .heritage{background:radial-gradient(ellipse at 25% 50%,#2a2114 0%,#0f0d0a 55%,#050403 100%)}
 .heritage-text h2{color:var(--gold-l)}
 @media (max-width:600px){.script{font-size:1.7rem}.hero-content .script{font-size:2rem}}
+
+/* ============ Wedding & events venues ============ */
+.venue-list{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:50px}
+.venue-card{display:flex;align-items:center;gap:12px;padding:18px 20px;background:#fff;border:1px solid rgba(201,161,74,.35);border-radius:14px;box-shadow:0 10px 30px -18px rgba(11,10,8,.35);font-family:var(--serif);font-size:1.15rem;font-weight:600;color:var(--ink);transition:.35s}
+.venue-card i{flex-shrink:0;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--gold-d),var(--gold),var(--gold-l));color:var(--maroon-d);font-size:.95rem}
+.venue-card:hover{transform:translateY(-4px);border-color:var(--gold)}
+@media (max-width:960px){.venue-list{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:480px){.venue-list{grid-template-columns:1fr}}
