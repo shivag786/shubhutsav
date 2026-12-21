@@ -35,7 +35,7 @@
   <div class="topbar">
     <div class="container">
       <div class="tb-left"><i class="fa-solid fa-location-dot"></i>{{ setting('topbar_text', 'Orchha, Jhansi • Weddings & Events Across India') }}</div>
-      <div><a href="{{ tel_link() }}"><i class="fa-solid fa-phone"></i>{{ setting('phone_display', '+91 63937 37192') }}</a><a href="mailto:{{ setting('email') }}"><i class="fa-solid fa-envelope"></i>{{ setting('email') }}</a></div>
+      <div><a href="{{ tel_link() }}"><i class="fa-solid fa-phone"></i>{{ setting('phone_display', '+91 99816 55068') }}</a><a href="mailto:{{ setting('email') }}"><i class="fa-solid fa-envelope"></i>{{ setting('email') }}</a></div>
     </div>
   </div>
   <div class="container">

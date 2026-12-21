@@ -38,11 +38,11 @@ class ContentSeeder extends Seeder
             'topbar_text' => 'Orchha, Jhansi • Weddings & Events Across India',
             'footer_about' => 'Creating royal, joyful and stress-free weddings & events across India. Your celebration, our passion.',
             'copyright' => 'Surendra Events, Orchha. All rights reserved.',
-            'phone' => '916393737192',
-            'phone_display' => '+91 63937 37192',
-            'whatsapp' => '916393737192',
+            'phone' => '919981655068',
+            'phone_display' => '+91 99816 55068',
+            'whatsapp' => '919981655068',
             'whatsapp_message' => "Hello, I'm interested in your wedding & event planning services.",
-            'email' => 'hello@shubhutsav.in',
+            'email' => 'surendrayadav3585@gmail.com',
             'address' => 'Serving Pan India',
             'hours' => 'Mon – Sun, 9:00 AM – 9:00 PM',
             'map_embed' => '',
@@ -82,7 +82,7 @@ class ContentSeeder extends Seeder
             'event_types' => "Wedding\nDestination Wedding\nEngagement / Roka\nHaldi / Mehndi / Sangeet\nBirthday / Anniversary\nCorporate Event\nOther",
             'budget_options' => "Under ₹3 Lakh\n₹3 – 8 Lakh\n₹8 – 20 Lakh\n₹20 Lakh+",
             'meta_title' => 'Surendra Events Orchha | Wedding & Event Planners – Plan • Decorate • Celebrate',
-            'meta_description' => "Surendra Events – India's premium wedding & event planners. Destination weddings, decor, Haldi, Mehndi, Sangeet, catering, corporate events & more. Call +91 63937 37192.",
+            'meta_description' => "Surendra Events – India's premium wedding & event planners. Destination weddings, decor, Haldi, Mehndi, Sangeet, catering, corporate events & more. Call +91 99816 55068.",
             'about_meta' => 'Meet the team behind Surendra Events – a decade of royal, joyful and stress-free weddings & events across India.',
         ]);
 
@@ -262,7 +262,7 @@ class ContentSeeder extends Seeder
 
         /* ---------------- Custom pages ---------------- */
         Page::create(['title' => 'Privacy Policy', 'slug' => 'privacy-policy', 'subtitle' => 'How we collect, use and protect your information.', 'sort_order' => 1,
-            'content' => '<h2>Information We Collect</h2><p>When you submit an enquiry we collect your name, phone number, email address and event details so that we can contact you and prepare a quotation.</p><h2>How We Use It</h2><ul><li>To respond to your enquiry and plan your event</li><li>To share quotations, updates and invoices</li><li>To improve our services</li></ul><h2>Sharing</h2><p>We never sell your data. Details are shared only with vendors directly involved in your event, with your consent.</p><h2>Contact</h2><p>For any privacy questions, write to us at hello@shubhutsav.in.</p>']);
+            'content' => '<h2>Information We Collect</h2><p>When you submit an enquiry we collect your name, phone number, email address and event details so that we can contact you and prepare a quotation.</p><h2>How We Use It</h2><ul><li>To respond to your enquiry and plan your event</li><li>To share quotations, updates and invoices</li><li>To improve our services</li></ul><h2>Sharing</h2><p>We never sell your data. Details are shared only with vendors directly involved in your event, with your consent.</p><h2>Contact</h2><p>For any privacy questions, write to us at surendrayadav3585@gmail.com.</p>']);
         Page::create(['title' => 'Terms & Conditions', 'slug' => 'terms-and-conditions', 'subtitle' => 'Please read these terms before booking our services.', 'sort_order' => 2,
             'content' => '<h2>Bookings</h2><p>Dates are confirmed only after receipt of the booking advance and a signed agreement.</p><h2>Payments</h2><p>The balance amount is payable in milestones as per the agreed schedule, before the event date.</p><h2>Cancellations</h2><p>Cancellation charges depend on the notice period and vendor commitments already made. Details are shared in your agreement.</p><h2>Changes</h2><p>Changes in guest count, venue or scope may change the final quotation.</p>']);
     }

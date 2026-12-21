@@ -33,7 +33,7 @@ if (! function_exists('wa_link')) {
     /** WhatsApp click-to-chat link with optional prefilled text. */
     function wa_link(?string $text = null): string
     {
-        $num = preg_replace('/\D/', '', setting('whatsapp', '916393737192'));
+        $num = preg_replace('/\D/', '', setting('whatsapp', '919981655068'));
 
         return 'https://wa.me/'.$num.($text ? '?text='.rawurlencode($text) : '');
     }
@@ -42,7 +42,7 @@ if (! function_exists('wa_link')) {
 if (! function_exists('tel_link')) {
     function tel_link(): string
     {
-        return 'tel:+'.preg_replace('/\D/', '', setting('phone', '916393737192'));
+        return 'tel:+'.preg_replace('/\D/', '', setting('phone', '919981655068'));
     }
 }
 

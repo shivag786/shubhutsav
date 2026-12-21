@@ -48,8 +48,8 @@ p{line-height:1.7}
 header{position:fixed;top:0;left:0;right:0;z-index:1000;transition:.4s}
 header.scrolled{background:rgba(11,10,8,.92);backdrop-filter:blur(14px);box-shadow:0 10px 30px rgba(0,0,0,.2)}
 header.scrolled .topbar{display:none}
-nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0;transition:.4s}
-header.scrolled nav{padding:12px 0}
+nav{display:flex;align-items:center;justify-content:space-between;padding:0;transition:.4s}
+header.scrolled nav{padding:0}
 .logo{display:flex;align-items:center;gap:10px;color:#fff}
 .logo-mark{width:46px;height:46px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;font-family:var(--font);color:var(--gold);font-size:1rem;font-weight:700;flex-shrink:0}
 .logo b{font-family:var(--font);font-size:1.3rem;display:block;line-height:1.2}
@@ -344,7 +344,11 @@ footer li a{transition:.3s}
   section{padding:70px 0}
   .topbar .tb-left{display:none}
   .topbar .container{justify-content:center}
-  .hero{padding:130px 0 90px}
+  .topbar{font-size:.72rem;padding:6px 0}
+  .topbar .container>div{display:flex;justify-content:center;flex-wrap:nowrap;white-space:nowrap}
+  .topbar a{margin:0 7px}
+  .topbar i{margin-right:4px}
+  .hero{padding:150px 0 90px}
   .hero p{font-size:1rem}
   .hero-btns .btn{width:100%;justify-content:center}
   .hero-badges{flex-direction:column;gap:10px;margin-top:30px}
@@ -507,13 +511,13 @@ footer li a{transition:.3s}
 }
 @media (max-width:600px){
   .card-grid{grid-template-columns:1fr}
-  .page-hero{padding:150px 0 80px}
+  .page-hero{padding:160px 0 80px}
   .hl-grid{grid-template-columns:1fr}
 }
 
 /* ============ Brand logo & Orchha mandir ============ */
-.logo-img{height:80px;width:auto;display:block;filter:drop-shadow(0 4px 14px rgba(0,0,0,.35));transition:height .4s}
-header.scrolled .logo-img{height:60px}
+.logo-img{height:82px;width:auto;display:block;filter:drop-shadow(0 4px 14px rgba(0,0,0,.35));transition:height .4s}
+header.scrolled .logo-img{height:82px}
 .logo-img-lg{height:110px}
 .loader-logo{position:absolute;width:62px;height:62px;border-radius:50%;object-fit:cover}
 .heritage{position:relative;overflow:hidden;padding:100px 0;background:radial-gradient(ellipse at 25% 50%,#221b10 0%,var(--maroon-d) 55%,#080706 100%);color:#e8dcc4}
@@ -538,8 +542,8 @@ footer.has-mandir>*{position:relative}
   .heritage{padding:70px 0}
   .heritage-grid{grid-template-columns:1fr;gap:30px;text-align:center}
   .heritage-tags{justify-content:center}
-  .logo-img{height:62px}
-  header.scrolled .logo-img{height:50px}
+  .logo-img{height:82px}
+  header.scrolled .logo-img{height:82px}
   .logo-img-lg{height:96px}
 }
 

@@ -22,9 +22,9 @@ class SettingController extends Controller
                 'copyright' => ['Copyright Line', 'text'],
             ]],
             'Contact & Social' => ['fa-solid fa-address-book', [
-                'phone' => ['Phone (digits with country code)', 'text', 'Used for call links, e.g. 916393737192'],
-                'phone_display' => ['Phone (display format)', 'text', 'e.g. +91 63937 37192'],
-                'whatsapp' => ['WhatsApp Number', 'text', 'Digits with country code, e.g. 916393737192'],
+                'phone' => ['Phone (digits with country code)', 'text', 'Used for call links, e.g. 919981655068'],
+                'phone_display' => ['Phone (display format)', 'text', 'e.g. +91 99816 55068'],
+                'whatsapp' => ['WhatsApp Number', 'text', 'Digits with country code, e.g. 919981655068'],
                 'whatsapp_message' => ['Default WhatsApp Message', 'text'],
                 'email' => ['Email', 'text'],
                 'address' => ['Address', 'text'],
